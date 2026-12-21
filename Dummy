@@ -1,0 +1,15 @@
+echo "===== JENKINS PROCESS ====="
+ps -ef | grep '[j]enkins.war'
+
+echo "===== JENKINS JAVA PROCESS ====="
+PID=$(pgrep -f 'jenkins.war' | head -1)
+
+if [ -n "$PID" ]; then
+    echo "PID: $PID"
+    readlink -f /proc/$PID/exe
+    tr '\0' '\n' < /proc/$PID/environ | grep -E 'JAVA_HOME|JENKINS_HOME'
+    /proc/$PID/exe -version 2>&1
+fi
+
+echo "===== INSTALLED JAVA PATHS ====="
+ls -l /usr/lib/jvm/
