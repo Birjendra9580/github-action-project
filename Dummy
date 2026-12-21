@@ -1,5 +1,6 @@
-tar -czpf /var/backups/jenkins-pre-core-upgrade/system-config.tar.gz -C / etc var/spool/cron root/.ssh
-
-dpkg-query -W -f='${binary:Package} ${Version}\n' > /var/backups/jenkins-pre-core-upgrade/packages-before.txt
-
-dpkg-query -W -f='${Version}\n' jenkins
+user# 
+root@jenkins-vm:/home/vvdn-user# tar -czpf /var/backups/jenkins-pre-core-upgrade/system-config.tar.gz -C / etc var/spool/cron root/.ssh
+root@jenkins-vm:/home/vvdn-user# dpkg-query -W -f='${binary:Package} ${Version}\n' > /var/backups/jenkins-pre-core-upgrade/packages-before.txt
+root@jenkins-vm:/home/vvdn-user# dpkg-query -W -f='${Version}\n' jenkins
+2.387.3
+root@jenkins-vm:/home/vvdn-user# 
