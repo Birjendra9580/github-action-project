@@ -1,12 +1,1 @@
--developer:~# 
-root@nearrtric-developer:~# 
-root@nearrtric-developer:~# apt-cache policy openjdk-21-jre
-openjdk-21-jre:
-  Installed: (none)
-  Candidate: 21.0.13.1+2-1~22.04.1
-  Version table:
-     21.0.13.1+2-1~22.04.1 500
-        500 http://asia-south1.gce.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 Packages
-        500 http://security.ubuntu.com/ubuntu jammy-security/universe amd64 Packages
-root@nearrtric-developer:~# 
 
