@@ -1,4 +1,5 @@
-echo "===== JAVA EXECUTABLE ====="
+vdn-user# 
+root@jenkins-vm:/home/vvdn-user# echo "===== JAVA EXECUTABLE ====="
 readlink -f /usr/bin/java
 
 echo "===== JENKINS CLI LOCATION ====="
@@ -7,3 +8,15 @@ find / -name 'jenkins-cli.jar' -o -name 'jenkins.war' 2>/dev/null
 echo "===== JENKINS LOCAL API ====="
 curl -s http://127.0.0.1:8080/api/json?tree=mode,nodeDescription,numExecutors \
 | python3 -m json.tool
+===== JAVA EXECUTABLE =====
+/opt/graalvm-17/bin/java
+===== JENKINS CLI LOCATION =====
+/usr/share/java/jenkins.war
+===== JENKINS LOCAL API =====
+{
+    "_class": "hudson.model.Hudson",
+    "mode": "NORMAL",
+    "nodeDescription": "the Jenkins controller's built-in node",
+    "numExecutors": 2
+}
+root@jenkins-vm:/home/vvdn-user# 
