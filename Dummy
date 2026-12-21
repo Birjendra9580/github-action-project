@@ -1,1 +1,5 @@
-tar -tzf /var/backups/jenkins-pre-core-upgrade/jenkins-home.tar.gz > /dev/null && echo "JENKINS BACKUP VALID"
+vdn-user# 
+root@jenkins-vm:/home/vvdn-user# tar -tzf /var/backups/jenkins-pre-core-upgrade/jenkins-home.tar.gz > /dev/null && echo "JENKINS BACKUP VALID"
+JENKINS BACKUP VALID
+root@jenkins-vm:/home/vvdn-user# 
+
