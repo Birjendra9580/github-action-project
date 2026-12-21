@@ -1,1 +1,7 @@
-ls -l /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+r:~# 
+root@nearrtric-developer:~# 
+root@nearrtric-developer:~# 
+root@nearrtric-developer:~# ls -l /usr/lib/jvm/java-21-openjdk-amd64/bin/java
+ls: cannot access '/usr/lib/jvm/java-21-openjdk-amd64/bin/java': No such file or directory
+root@nearrtric-developer:~# 
+
