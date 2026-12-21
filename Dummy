@@ -1,1 +1,11 @@
-/usr/lib/jvm/java-21-openjdk-amd64/bin/java -version && /usr/lib/jvm/java-17-openjdk-amd64/bin/java -version
+g:~# 
+root@qa-testing:~# 
+root@qa-testing:~# /usr/lib/jvm/java-21-openjdk-amd64/bin/java -version && /usr/lib/jvm/java-17-openjdk-amd64/bin/java -version
+openjdk version "21.0.7" 2025-04-15
+OpenJDK Runtime Environment (build 21.0.7+6-Ubuntu-0ubuntu120.04)
+OpenJDK 64-Bit Server VM (build 21.0.7+6-Ubuntu-0ubuntu120.04, mixed mode, sharing)
+openjdk version "17.0.11" 2024-04-16
+OpenJDK Runtime Environment (build 17.0.11+9-Ubuntu-120.04.2)
+OpenJDK 64-Bit Server VM (build 17.0.11+9-Ubuntu-120.04.2, mixed mode, sharing)
+root@qa-testing:~# 
+
