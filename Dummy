@@ -1,15 +1,30 @@
-echo "===== JENKINS PROCESS ====="
-ps -ef | grep '[j]enkins.war'
+dn-user# 
+root@jenkins-vm:/home/vvdn-user# 
+root@jenkins-vm:/home/vvdn-user# apt-get -s install openjdk-21-jre
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following packages were automatically installed and are no longer required:
+  accountsservice at bsdmainutils cryptsetup-run g++-9 gcc-10-base glib-networking glib-networking-common glib-networking-services
+  language-selector-common libaccountsservice0 libasn1-8-heimdal libcanberra0 libcbor0.6 libdns-export1109 libevent-2.1-7 libffi7 libfl2
+  libfuse2 libgdk-pixbuf-xlib-2.0-0 libgdk-pixbuf2.0-0 libgssapi3-heimdal libhcrypto4-heimdal libheimbase1-heimdal libheimntlm0-heimdal
+  libhogweed5 libhx509-5-heimdal libicu66 libidn11 libisl22 libjson-c4 libjson-glib-1.0-0 libjson-glib-1.0-common libjsoncpp1
+  libkrb5-26-heimdal libldap-2.4-2 libllvm12 libltdl7 libmpdec2 libnettle7 libntfs-3g883 libogg0 libperl5.30 libproxy1v5 libpython3.8
+  libpython3.8-dev libpython3.8-minimal libpython3.8-stdlib libreadline5 librest-0.7-0 libroken18-heimdal libsoup-gnome2.4-1 libsoup2.4-1
+  libsoup2.4-common libssl1.1 libstdc++-9-dev libtdb1 liburcu6 libvorbis0a libvorbisfile3 libwebp6 libwind0-heimdal ltrace lz4 ncal
+  perl-modules-5.30 popularity-contest python-pip-whl python3-entrypoints python3-requests-unixsocket python3.8 python3.8-dev
+  python3.8-minimal sound-theme-freedesktop
+Use 'sudo apt autoremove' to remove them.
+The following additional packages will be installed:
+  openjdk-21-jre-headless
+Suggested packages:
+  libnss-mdns fonts-ipafont-gothic fonts-ipafont-mincho fonts-wqy-microhei | fonts-wqy-zenhei fonts-indic
+The following NEW packages will be installed:
+  openjdk-21-jre openjdk-21-jre-headless
+0 upgraded, 2 newly installed, 0 to remove and 2 not upgraded.
+Inst openjdk-21-jre-headless (21.0.13.1+2-1~22.04.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst openjdk-21-jre (21.0.13.1+2-1~22.04.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf openjdk-21-jre-headless (21.0.13.1+2-1~22.04.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf openjdk-21-jre (21.0.13.1+2-1~22.04.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+root@jenkins-vm:/home/vvdn-user# 
 
-echo "===== JENKINS JAVA PROCESS ====="
-PID=$(pgrep -f 'jenkins.war' | head -1)
-
-if [ -n "$PID" ]; then
-    echo "PID: $PID"
-    readlink -f /proc/$PID/exe
-    tr '\0' '\n' < /proc/$PID/environ | grep -E 'JAVA_HOME|JENKINS_HOME'
-    /proc/$PID/exe -version 2>&1
-fi
-
-echo "===== INSTALLED JAVA PATHS ====="
-ls -l /usr/lib/jvm/
