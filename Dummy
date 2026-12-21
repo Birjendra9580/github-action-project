@@ -1,6 +1,61 @@
-apt-get install -y openjdk-21-jre
+r# 
+root@jenkins-vm:/home/vvdn-user# apt-get install -y openjdk-21-jre
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following packages were automatically installed and are no longer required:
+  accountsservice at bsdmainutils cryptsetup-run g++-9 gcc-10-base glib-networking glib-networking-common glib-networking-services
+  language-selector-common libaccountsservice0 libasn1-8-heimdal libcanberra0 libcbor0.6 libdns-export1109 libevent-2.1-7 libffi7 libfl2
+  libfuse2 libgdk-pixbuf-xlib-2.0-0 libgdk-pixbuf2.0-0 libgssapi3-heimdal libhcrypto4-heimdal libheimbase1-heimdal libheimntlm0-heimdal
+  libhogweed5 libhx509-5-heimdal libicu66 libidn11 libisl22 libjson-c4 libjson-glib-1.0-0 libjson-glib-1.0-common libjsoncpp1
+  libkrb5-26-heimdal libldap-2.4-2 libllvm12 libltdl7 libmpdec2 libnettle7 libntfs-3g883 libogg0 libperl5.30 libproxy1v5 libpython3.8
+  libpython3.8-dev libpython3.8-minimal libpython3.8-stdlib libreadline5 librest-0.7-0 libroken18-heimdal libsoup-gnome2.4-1 libsoup2.4-1
+  libsoup2.4-common libssl1.1 libstdc++-9-dev libtdb1 liburcu6 libvorbis0a libvorbisfile3 libwebp6 libwind0-heimdal ltrace lz4 ncal
+  perl-modules-5.30 popularity-contest python-pip-whl python3-entrypoints python3-requests-unixsocket python3.8 python3.8-dev
+  python3.8-minimal sound-theme-freedesktop
+Use 'sudo apt autoremove' to remove them.
+The following additional packages will be installed:
+  openjdk-21-jre-headless
+Suggested packages:
+  libnss-mdns fonts-ipafont-gothic fonts-ipafont-mincho fonts-wqy-microhei | fonts-wqy-zenhei fonts-indic
+The following NEW packages will be installed:
+  openjdk-21-jre openjdk-21-jre-headless
+0 upgraded, 2 newly installed, 0 to remove and 2 not upgraded.
+Need to get 47.3 MB of archives.
+After this operation, 204 MB of additional disk space will be used.
+Get:1 http://us-central1.gce.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 openjdk-21-jre-headless amd64 21.0.13.1+2-1~22.04.1 [47.0 MB]
+Get:2 http://us-central1.gce.archive.ubuntu.com/ubuntu jammy-updates/universe amd64 openjdk-21-jre amd64 21.0.13.1+2-1~22.04.1 [238 kB]
+Fetched 47.3 MB in 2s (30.3 MB/s)      
+Selecting previously unselected package openjdk-21-jre-headless:amd64.
+(Reading database ... 219839 files and directories currently installed.)
+Preparing to unpack .../openjdk-21-jre-headless_21.0.13.1+2-1~22.04.1_amd64.deb ...
+Unpacking openjdk-21-jre-headless:amd64 (21.0.13.1+2-1~22.04.1) ...
+Selecting previously unselected package openjdk-21-jre:amd64.
+Preparing to unpack .../openjdk-21-jre_21.0.13.1+2-1~22.04.1_amd64.deb ...
+Unpacking openjdk-21-jre:amd64 (21.0.13.1+2-1~22.04.1) ...
+Setting up openjdk-21-jre-headless:amd64 (21.0.13.1+2-1~22.04.1) ...
+update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/jpackage to provide /usr/bin/jpackage (jpackage) in auto mode
+update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/keytool to provide /usr/bin/keytool (keytool) in auto mode
+update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/bin/rmiregistry to provide /usr/bin/rmiregistry (rmiregistry) in auto mode
+update-alternatives: using /usr/lib/jvm/java-21-openjdk-amd64/lib/jexec to provide /usr/bin/jexec (jexec) in auto mode
+Setting up openjdk-21-jre:amd64 (21.0.13.1+2-1~22.04.1) ...
+Processing triggers for hicolor-icon-theme (0.17-2) ...
+Processing triggers for mailcap (3.70+nmu1ubuntu1.22.04.1) ...
+Scanning processes...                                                                                                                         
+Scanning candidates...                                                                                                                        
+Scanning linux images...                                                                                                                      
 
-echo "===== JAVA 21 ====="
+Running kernel seems to be up-to-date.
+
+Restarting services...
+ systemctl restart packagekit.service
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+root@jenkins-vm:/home/vvdn-user# echo "===== JAVA 21 ====="
 /usr/lib/jvm/java-21-openjdk-amd64/bin/java -version
 
 echo "===== CURRENT DEFAULT JAVA ====="
@@ -11,3 +66,18 @@ echo "===== GRAALVM 17 ====="
 
 echo "===== JENKINS STATUS ====="
 systemctl is-active jenkins
+===== JAVA 21 =====
+openjdk version "21.0.13.1" 2026-11-17
+OpenJDK Runtime Environment (build 21.0.13.1+2-1-22.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-22.04.1-Ubuntu, mixed mode, sharing)
+===== CURRENT DEFAULT JAVA =====
+java version "17.0.12" 2024-07-16 LTS
+Java(TM) SE Runtime Environment Oracle GraalVM 17.0.12+8.1 (build 17.0.12+8-LTS-jvmci-23.0-b41)
+Java HotSpot(TM) 64-Bit Server VM Oracle GraalVM 17.0.12+8.1 (build 17.0.12+8-LTS-jvmci-23.0-b41, mixed mode, sharing)
+===== GRAALVM 17 =====
+java version "17.0.12" 2024-07-16 LTS
+Java(TM) SE Runtime Environment Oracle GraalVM 17.0.12+8.1 (build 17.0.12+8-LTS-jvmci-23.0-b41)
+Java HotSpot(TM) 64-Bit Server VM Oracle GraalVM 17.0.12+8.1 (build 17.0.12+8-LTS-jvmci-23.0-b41, mixed mode, sharing)
+===== JENKINS STATUS =====
+active
+root@jenkins-vm:/home/vvdn-user# 
