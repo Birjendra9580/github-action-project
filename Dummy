@@ -1,6 +1,1 @@
-me/vvdn-user# 
-root@jenkins-vm:/home/vvdn-user# tar -czpf /var/backups/jenkins-pre-core-upgrade/jenkins-home.tar.gz -C /var/lib jenkins
-root@jenkins-vm:/home/vvdn-user# ls -lh /var/backups/jenkins-pre-core-upgrade/jenkins-home.tar.gz
--rw-r--r-- 1 root root 730M Dec 21 17:27 /var/backups/jenkins-pre-core-upgrade/jenkins-home.tar.gz
-root@jenkins-vm:/home/vvdn-user# 
-
+tar -tzf /var/backups/jenkins-pre-core-upgrade/jenkins-home.tar.gz > /dev/null && echo "JENKINS BACKUP VALID"
