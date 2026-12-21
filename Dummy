@@ -1,4 +1,5 @@
-echo "===== JENKINS CLI JAR ====="
+er# 
+root@jenkins-vm:/home/vvdn-user# echo "===== JENKINS CLI JAR ====="
 find /usr/share/jenkins -maxdepth 2 -name 'jenkins-cli.jar' -ls 2>/dev/null
 
 echo "===== JENKINS LOCAL PORT ====="
@@ -6,3 +7,11 @@ curl -s -o /dev/null -w "HTTP Status: %{http_code}\n" http://127.0.0.1:8080/logi
 
 echo "===== JENKINS SERVICE USER ====="
 ps -o user,pid,args -C java
+===== JENKINS CLI JAR =====
+===== JENKINS LOCAL PORT =====
+HTTP Status: 200
+===== JENKINS SERVICE USER =====
+USER         PID COMMAND
+jenkins      537 /usr/bin/java -Djava.awt.headless=true -jar /usr/share/java/jenkins.war --webroot=/var/cache/jenkins/war --httpPort=8080
+root@jenkins-vm:/home/vvdn-user# 
+
