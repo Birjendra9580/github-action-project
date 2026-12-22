@@ -1,14 +1,1 @@
-ser# 
-root@jenkins-vm:/home/vvdn-user# sudo grep -n -B 3 -A 8 'Kubernetes-config' /var/lib/jenkins/credentials.xml
-240-        </com.cloudbees.plugins.credentials.impl.UsernamePasswordCredentialsImpl>
-241-        <org.jenkinsci.plugins.plaincredentials.impl.FileCredentialsImpl plugin="plain-credentials@143.v1b_df8b_d3b_e48">
-242-          <scope>GLOBAL</scope>
-243:          <id>Kubernetes-config</id>
-244-          <description>config-file</description>
-245-          <fileName>config</fileName>
-              <secretBytes> yaha secret hai.......
-              </org.jenkinsci.plugins.plaincredentials.impl.FileCredentialsImpl>
-248-        <com.cloudbees.plugins.credentials.impl.UsernamePasswordCredentialsImpl>
-249-          <scope>GLOBAL</scope>
-250-          <id>393433b1-f005-4327-89d0-3791542a7ac5</id>
-251-          <description>New password for QA-11</description>
+sudo mkdir -p /var/backups/jenkins-final-plugin-review && sudo tar -czf /var/backups/jenkins-final-plugin-review/plugins-current.tar.gz -C /var/lib/jenkins plugins && sudo cp -a /var/lib/jenkins/config.xml /var/lib/jenkins/credentials.xml /var/backups/jenkins-final-plugin-review/ && cd /var/backups/jenkins-final-plugin-review && sudo sha256sum plugins-current.tar.gz config.xml credentials.xml | sudo tee SHA256SUMS
