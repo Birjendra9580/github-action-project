@@ -1,3 +1,51 @@
-sudo grep -RniE \
+command output- 
+user# 
+root@jenkins-vm:/home/vvdn-user# sudo grep -RniE \
 'com\.cloudbees\.plugins\.credentials\.|com\.cloudbees\.hudson\.plugins\.folder\.properties\.|com\.cenqua\.hudson\.plugins\.|com\.cloudbees\.plugins\.extended__choice__parameter\.|org\.jenkinsci\.plugins\.kubernetes\.|gitlab.*branch' \
 /var/lib/jenkins/jobs /var/lib/jenkins/config.xml 2>/dev/null | head -100
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/config.xml:238:                    checkout scmGit(branches: [[name: &quot;*/${ricinfra_branch}&quot;]], extensions: [[$class: &apos;CloneOption&apos;, depth: 1, noTags: true, shallow: true, timeout: 120]], userRemoteConfigs: [[credentialsId: &apos;583ff29c-6ae8-40d5-8636-0facd466eae3&apos;, url: &apos;https://gitlab.vvdntech.com:8081/cdti_ricx/ric_infra.git&apos;, refspec: &quot;+refs/heads/${ricinfra_branch}:refs/remotes/origin/${ricinfra_branch}&quot;]])
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1003/build.xml:177:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1003/build.xml:179:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1003/build.xml:358:                    checkout scmGit(branches: [[name: &quot;*/${ricinfra_branch}&quot;]], extensions: [[$class: &apos;CloneOption&apos;, depth: 1, noTags: true, shallow: true, timeout: 120]], userRemoteConfigs: [[credentialsId: &apos;583ff29c-6ae8-40d5-8636-0facd466eae3&apos;, url: &apos;https://gitlab.vvdntech.com:8081/cdti_ricx/ric_infra.git&apos;, refspec: &quot;+refs/heads/${ricinfra_branch}:refs/remotes/origin/${ricinfra_branch}&quot;]])
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1004/build.xml:177:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1004/build.xml:179:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1004/build.xml:358:                    checkout scmGit(branches: [[name: &quot;*/${ricinfra_branch}&quot;]], extensions: [[$class: &apos;CloneOption&apos;, depth: 1, noTags: true, shallow: true, timeout: 120]], userRemoteConfigs: [[credentialsId: &apos;583ff29c-6ae8-40d5-8636-0facd466eae3&apos;, url: &apos;https://gitlab.vvdntech.com:8081/cdti_ricx/ric_infra.git&apos;, refspec: &quot;+refs/heads/${ricinfra_branch}:refs/remotes/origin/${ricinfra_branch}&quot;]])
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1005/build.xml:177:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1005/build.xml:179:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1005/build.xml:358:                    checkout scmGit(branches: [[name: &quot;*/${ricinfra_branch}&quot;]], extensions: [[$class: &apos;CloneOption&apos;, depth: 1, noTags: true, shallow: true, timeout: 120]], userRemoteConfigs: [[credentialsId: &apos;583ff29c-6ae8-40d5-8636-0facd466eae3&apos;, url: &apos;https://gitlab.vvdntech.com:8081/cdti_ricx/ric_infra.git&apos;, refspec: &quot;+refs/heads/${ricinfra_branch}:refs/remotes/origin/${ricinfra_branch}&quot;]])
+/var/lib/jenkins/jobs/terraform-automation/builds/107/build.xml:197:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1254.vb_96f366e7b_a_d">
+/var/lib/jenkins/jobs/terraform-automation/builds/107/build.xml:199:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/837/build.xml:89:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
+/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/837/build.xml:91:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/838/build.xml:89:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
+/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/838/build.xml:91:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/836/build.xml:89:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
+/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/836/build.xml:91:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+/var/lib/jenkins/jobs/NON-DEMO/builds/6/build.xml:134:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1254.vb_96f366e7b_a_d">
+/var/lib/jenkins/jobs/NON-DEMO/builds/6/build.xml:136:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+/var/lib/jenkins/jobs/nonrtric-services-10.14/builds/479/build.xml:137:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
+/var/lib/jenkins/jobs/nonrtric-services-10.14/builds/479/build.xml:139:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+/var/lib/jenkins/jobs/NEAR-DEMO/builds/39/build.xml:140:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1254.vb_96f366e7b_a_d">
+/var/lib/jenkins/jobs/NEAR-DEMO/builds/39/build.xml:142:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
+root@jenkins-vm:/home/vvdn-user# 
+
+
+
+plugin related output- 
+Extensible Choice Parameter	 Downloaded Successfully. Will be activated during the next boot
+GitLab Authentication	 Downloaded Successfully. Will be activated during the next boot
+LDAP	 Downloaded Successfully. Will be activated during the next boot
+Oracle Java SE Development Kit Installer	 Downloaded Successfully. Will be activated during the next boot
+PAM Authentication	 Downloaded Successfully. Will be activated during the next boot
+Pipeline: Milestone Step	 Downloaded Successfully. Will be activated during the next boot
+Pipeline	 Downloaded Successfully. Will be activated during the next boot
+Pipeline Graph Analysis	 Downloaded Successfully. Will be activated during the next boot
+Pipeline: GitHub Groovy Libraries	 Downloaded Successfully. Will be activated during the next boot
+Pipeline: REST API	 Downloaded Successfully. Will be activated during the next boot
+Pipeline: Stage View	 Downloaded Successfully. Will be activated during the next boot
+Post build task	 Downloaded Successfully. Will be activated during the next boot
+Prometheus metrics	 Downloaded Successfully. Will be activated during the next boot
+Resource Disposer	 Downloaded Successfully. Will be activated during the next boot
+SSH Agent	 Downloaded Successfully. Will be activated during the next boot
+SSH server	 Downloaded Successfully. Will be activated during the next boot
+Workspace Cleanup	 Downloaded Successfully. Will be activated during the next boot
