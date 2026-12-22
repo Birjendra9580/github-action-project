@@ -1,5 +1,204 @@
-root@jenkins-vm:/home/vvdn-user# 
-root@jenkins-vm:/home/vvdn-user# sudo grep -nE 'securityRealm|authorizationStrategy' /var/lib/jenkins/config.xml
-13:  <authorizationStrategy class="hudson.security.AuthorizationStrategy$Unsecured"/>
-14:  <securityRealm class="hudson.security.SecurityRealm$None"/>
-root@jenkins-vm:/home/vvdn-user# 
+Extended Choice Parameter
+Version404.v5f70da_ef68c6
+Build Parameters
+Adds extended functionality to Choice parameter
+Warning: This plugin version may not be safe to use. Please review the following security notices:
+Stored XSS vulnerability
+Stored XSS vulnerability
+Arbitrary JSON and property file read vulnerability
+CSRF vulnerability and missing permission checks allow SSRF
+This plugin is deprecated. In general, this means that it is either obsolete, no longer being developed, or may no longer work. Learn more.
+
+Extensible Choice Parameter
+Version265.vdd26b_27b_a_d52
+Groovy-related
+User Interface
+Build Parameters
+Extensible Choice Parameter provides several ways to retrieve choices, including the way to share choices among all jobs.
+Applying this update will address security vulnerabilities in the currently installed version.
+19 days ago	1.8.1	100
+
+GitLab Authentication
+Version1.31
+Authentication and User Management
+This is the an authentication plugin using gitlab OAuth.
+Applying this update will address security vulnerabilities in the currently installed version.
+1 mo 16 days ago	1.17	100
+
+GitLab Branch Source
+Version751.v1c8069c57e13
+Provides branch source and folder organization functionality for GitLab Repositories in Jenkins
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+20 days ago	660.vd45c0f4c0042	96
+
+Kubernetes
+Version4568.v451eb_61b_83ea_
+Cloud Providers
+Cluster Management
+kubernetes
+Agent Management
+This plugin integrates Jenkins with Kubernetes
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Credentials (0.10.0)
+Kubernetes Client API (6.4.1-215.v2ed17097a_8e9)
+6 days 16 hr ago	3937.vd7b_82db_e347b_	97
+
+Kubernetes CLI
+Version1.375.v8001982544ba
+kubernetes
+Configure kubectl for Kubernetes
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Credentials (0.10.0)
+10 mo ago	1.12.0	100
+
+Kubernetes Client API
+Version7.3.1-256.v788a_0b_787114
+kubernetes
+Library plugins (for use by other plugins)
+Kubernetes Client API plugin for use by other Jenkins plugins.
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are affected by this:
+Kubernetes Credentials (0.10.0)
+Kubernetes (3937.vd7b_82db_e347b_)
+Kubernetes Credentials Provider (1.225.v14f9e6b_28f53)
+1 yr 5 mo ago	6.4.1-215.v2ed17097a_8e9	90
+
+Kubernetes Credentials
+Version207.v492f58828b_ed
+kubernetes
+credentials
+Common classes for Kubernetes credentials
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are affected by this:
+Kubernetes CLI (1.12.0)
+Kubernetes (3937.vd7b_82db_e347b_)
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Client API (6.4.1-215.v2ed17097a_8e9)
+11 mo ago	0.10.0	97
+
+Kubernetes Credentials Provider
+Version1.324.v5271cd145cb_1
+kubernetes
+credentials
+Provides a read only credentials store backed by Kubernetes.
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Client API (6.4.1-215.v2ed17097a_8e9)
+1 mo 24 days ago	1.225.v14f9e6b_28f53	94
+
+LDAP
+Version825.v2fca_37dd5b_cb_
+Authentication and User Management
+Adds LDAP authentication to Jenkins
+Applying this update will address security vulnerabilities in the currently installed version.
+3 mo 28 days ago	682.v7b_544c9d1512	97
+
+Matrix Authorization Strategy
+Version3.3
+Security
+Authentication and User Management
+Offers matrix-based security authorization strategies (global and per-project).
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+5 mo 10 days ago	3.1.7	100
+
+Oracle Java SE Development Kit Installer
+Version105.v6cc391d48d4c
+Allows the Oracle Java SE Development Kit (JDK) to be installed via download from Oracle's website.
+23 days ago	66.vd8fa_64ee91b_d	100
+
+PAM Authentication
+Version1.12
+Security
+Adds Unix Pluggable Authentication Module (PAM) support to Jenkins
+1 yr 9 mo ago	1.10	88
+
+Pipeline
+Version608.v67378e9d3db_1
+Command Line Interface
+Agent Management
+Build Triggers
+Miscellaneous
+A suite of plugins that lets you orchestrate automation, simple or complex. See Pipeline as Code with Jenkins for more details.
+1 yr 9 mo ago	596.v8c21c963d92d	93
+
+Pipeline Graph Analysis
+Version254.v0f63a_a_447dca_
+Library plugins (for use by other plugins)
+Provides a REST API to access pipeline and pipeline run data.
+10 mo ago	202.va_d268e64deb_3	95
+
+Pipeline: GitHub Groovy Libraries
+Version65.v203688e7727e
+pipeline
+github
+Allows Pipeline Groovy libraries to be loaded on the fly from GitHub.
+1 yr 10 mo ago	42.v0739460cda_c4	91
+
+Pipeline: REST API
+Version2.41
+User Interface
+Provides a REST API to access pipeline and pipeline run data.
+8 mo 7 days ago	2.34	100
+
+Pipeline: Stage View
+Version2.41
+User Interface
+Pipeline Stage View Plugin.
+8 mo 7 days ago	2.32	97
+
+Post build task
+Version78.v24529f1f5cdb_
+Build Tools
+Other Post-Build Actions
+Allows to execute a batch/shell task depending on the build log output.
+1 yr 6 mo ago	1.9	94
+
+Prometheus metrics
+Version886.v7c990f6321f3
+monitoring
+Miscellaneous
+Jenkins Prometheus Plugin expose an endpoint (default /prometheus) with metrics where a Prometheus Server can scrape.
+9 days 13 hr ago	787.v52e8f47488fc	96
+
+Resource Disposer
+Version0.25
+Dispose resources asynchronously. Utility plugin for resources that require more retries or take a long time to delete
+2 yr 1 mo ago	0.22	90
+
+SSH Agent
+Version436.v00f1f2d49128
+credentials
+This plugin allows you to provide SSH credentials to builds via a ssh-agent in Jenkins.
+20 days ago	333.v878b_53c89511	100
+
+SSH server
+Version3.384.vc89b_5e138cf9
+Adds SSH server functionality to Jenkins, exposing CLI commands through it.
+10 mo ago	3.303.vefc7119b_ec23	97
+
+ThinBackup
+Version2.1.5
+Miscellaneous
+Backups the most important global and job specific configuration files.
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+4 mo 0 days ago	1.18	100
+
+Timestamper
+Version1042.v7996c05c9c96
+Build Wrappers
+Adds timestamps to the Console Output
+6 days 12 hr ago	1.25	100
+
+Workspace Cleanup
+Version0.49
+Build Wrappers
+Other Post-Build Actions
+This plugin deletes the project workspace when invoked.
+1 yr 4 mo ago	0.45	97
+
