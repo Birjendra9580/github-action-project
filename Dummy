@@ -12,22 +12,9 @@ View
 Plugin manager
 
 Warnings have been published for the following currently installed components:
-Extended Choice Parameter Plugin 382.v5697b_32134e8
+Extended Choice Parameter Plugin 404.v5f70da_ef68c6
 Stored XSS vulnerability (no fix available)
 Stored XSS vulnerability (no fix available)
 Arbitrary JSON and property file read vulnerability (no fix available)
 CSRF vulnerability and missing permission checks allow SSRF (no fix available)
 No fixes for these issues are available. It is recommended that you review the security advisory and apply mitigations if possible, or uninstall this plugin.
-
-plugin - 
-Extended Choice Parameter
-Version404.v5f70da_ef68c6
-Build Parameters
-Adds extended functionality to Choice parameter
-Warning: This plugin version may not be safe to use. Please review the following security notices:
-Stored XSS vulnerability
-Stored XSS vulnerability
-Arbitrary JSON and property file read vulnerability
-CSRF vulnerability and missing permission checks allow SSRF
-This plugin is deprecated. In general, this means that it is either obsolete, no longer being developed, or may no longer work. Learn more.
-1 day 14 hr ago	382.v5697b_32134e8	47
