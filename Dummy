@@ -1,1 +1,7 @@
-sudo mkdir -p /var/backups/jenkins-final-plugin-review && sudo tar -czf /var/backups/jenkins-final-plugin-review/plugins-current.tar.gz -C /var/lib/jenkins plugins && sudo cp -a /var/lib/jenkins/config.xml /var/lib/jenkins/credentials.xml /var/backups/jenkins-final-plugin-review/ && cd /var/backups/jenkins-final-plugin-review && sudo sha256sum plugins-current.tar.gz config.xml credentials.xml | sudo tee SHA256SUMS
+ser# 
+root@jenkins-vm:/home/vvdn-user# sudo mkdir -p /var/backups/jenkins-final-plugin-review && sudo tar -czf /var/backups/jenkins-final-plugin-review/plugins-current.tar.gz -C /var/lib/jenkins plugins && sudo cp -a /var/lib/jenkins/config.xml /var/lib/jenkins/credentials.xml /var/backups/jenkins-final-plugin-review/ && cd /var/backups/jenkins-final-plugin-review && sudo sha256sum plugins-current.tar.gz config.xml credentials.xml | sudo tee SHA256SUMS
+4b8bcef0b082c6c9abba3e490950f0a3cc62b3d3f3e63b7fd256b7e3168f9394  plugins-current.tar.gz
+f80968856a0a0598d0beebc1e8af05d1dfaa1dc8b527b8f675e27fc3d0ae29ac  config.xml
+771877c833dff2cbc4f36c406fb8b665a45bbdd9f4b983a6053de25b0ecb7ab5  credentials.xml
+root@jenkins-vm:/var/backups/jenkins-final-plugin-review# 
+
