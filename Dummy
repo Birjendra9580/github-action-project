@@ -1,21 +1,9 @@
-Matrix Authorization Strategy
-Version3.3
-Security
-Authentication and User Management
-Offers matrix-based security authorization strategies (global and per-project).
-Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
-Applying this update will address security vulnerabilities in the currently installed version.
 
-ThinBackup
-Version2.1.5
-Miscellaneous
-Backups the most important global and job specific configuration files.
-Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
-Applying this update will address security vulnerabilities in the currently installed version.
-
-GitLab Branch Source
-Version751.v1c8069c57e13
-Provides branch source and folder organization functionality for GitLab Repositories in Jenkins
-Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
-Applying this update will address security vulnerabilities in the currently installed version.
-
+Preparation	
+Checking internet connectivity
+Checking update center connectivity
+Success
+Timestamper	 Downloaded Successfully. Will be activated during the next boot
+GitLab Branch Source	 Downloaded Successfully. Will be activated during the next boot
+Matrix Authorization Strategy	 Downloaded Successfully. Will be activated during the next boot
+ThinBackup	 Downloaded Successfully. Will be activated during the next boot
