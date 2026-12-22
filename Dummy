@@ -1,1 +1,5 @@
-sudo grep -nE 'securityRealm|authorizationStrategy' /var/lib/jenkins/config.xml
+root@jenkins-vm:/home/vvdn-user# 
+root@jenkins-vm:/home/vvdn-user# sudo grep -nE 'securityRealm|authorizationStrategy' /var/lib/jenkins/config.xml
+13:  <authorizationStrategy class="hudson.security.AuthorizationStrategy$Unsecured"/>
+14:  <securityRealm class="hudson.security.SecurityRealm$None"/>
+root@jenkins-vm:/home/vvdn-user# 
