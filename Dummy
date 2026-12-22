@@ -1,7 +1,7 @@
-user# 
-root@jenkins-vm:/home/vvdn-user# sudo grep -RIlE \
-'GitLabSCMSource|GitLabSCMNavigator|OrganizationFolder|KubernetesCloud|org\.csanchez\.jenkins\.plugins\.kubernetes|extendedChoice|ExtendedChoice|thinBackup|ThinBackup' \
-/var/lib/jenkins/config.xml /var/lib/jenkins/jobs \
---include='config.xml' 2>/dev/null
+sudo grep -nEi -C 4 \
+'GitLabSCMSource|GitLabSCMNavigator|OrganizationFolder|KubernetesCloud|Kubernetes|extendedChoice|ExtendedChoice|thinBackup|ThinBackup|matrix' \
 /var/lib/jenkins/config.xml
-root@jenkins-vm:/home/vvdn-user# 
+
+sudo grep -nEi -C 4 \
+'GitLabSCMSource|GitLabSCMNavigator|OrganizationFolder|KubernetesCloud|Kubernetes|extendedChoice|ExtendedChoice|thinBackup|ThinBackup|matrix' \
+/var/lib/jenkins/config.xml
