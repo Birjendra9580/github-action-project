@@ -1,1 +1,4 @@
-
+sudo grep -RIlE \
+'GitLabSCMSource|GitLabSCMNavigator|OrganizationFolder|KubernetesCloud|org\.csanchez\.jenkins\.plugins\.kubernetes|extendedChoice|ExtendedChoice|thinBackup|ThinBackup' \
+/var/lib/jenkins/config.xml /var/lib/jenkins/jobs \
+--include='config.xml' 2>/dev/null
