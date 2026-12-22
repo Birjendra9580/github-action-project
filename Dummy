@@ -1,7 +1,21 @@
-ser# 
-root@jenkins-vm:/home/vvdn-user# sudo mkdir -p /var/backups/jenkins-final-plugin-review && sudo tar -czf /var/backups/jenkins-final-plugin-review/plugins-current.tar.gz -C /var/lib/jenkins plugins && sudo cp -a /var/lib/jenkins/config.xml /var/lib/jenkins/credentials.xml /var/backups/jenkins-final-plugin-review/ && cd /var/backups/jenkins-final-plugin-review && sudo sha256sum plugins-current.tar.gz config.xml credentials.xml | sudo tee SHA256SUMS
-4b8bcef0b082c6c9abba3e490950f0a3cc62b3d3f3e63b7fd256b7e3168f9394  plugins-current.tar.gz
-f80968856a0a0598d0beebc1e8af05d1dfaa1dc8b527b8f675e27fc3d0ae29ac  config.xml
-771877c833dff2cbc4f36c406fb8b665a45bbdd9f4b983a6053de25b0ecb7ab5  credentials.xml
-root@jenkins-vm:/var/backups/jenkins-final-plugin-review# 
+Matrix Authorization Strategy
+Version3.3
+Security
+Authentication and User Management
+Offers matrix-based security authorization strategies (global and per-project).
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+
+ThinBackup
+Version2.1.5
+Miscellaneous
+Backups the most important global and job specific configuration files.
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+
+GitLab Branch Source
+Version751.v1c8069c57e13
+Provides branch source and folder organization functionality for GitLab Repositories in Jenkins
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
 
