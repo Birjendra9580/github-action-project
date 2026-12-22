@@ -1,13 +1,1 @@
-Active Choices	 Downloaded Successfully. Will be activated during the next boot
-Command Agent Launcher	 Downloaded Successfully. Will be activated during the next boot
-Java JSON Web Token (JJWT)	 Downloaded Successfully. Will be activated during the next boot
-GitHub API	 Downloaded Successfully. Will be activated during the next boot
-GitHub	 Downloaded Successfully. Will be activated during the next boot
-GitHub API	 Success
-GitHub Branch Source	 Downloaded Successfully. Will be activated during the next boot
-Jersey 3 API	 Downloaded Successfully. Will be activated during the next boot
-GitLab	 Downloaded Successfully. Will be activated during the next boot
-GitLab API	 Downloaded Successfully. Will be activated during the next boot
-OAuth Credentials	 Downloaded Successfully. Will be activated during the next boot
-Google OAuth Credentials	 Downloaded Successfully. Will be activated during the next boot
-Metrics	 Downloaded Successfully. Will be activated during the next boot
+sudo grep -nE 'securityRealm|authorizationStrategy' /var/lib/jenkins/config.xml
