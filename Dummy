@@ -1,100 +1,93 @@
-Plugins
-Updates
-105
-Available plugins
-Installed plugins
-Advanced settings
-Download progress
-Download progress
-Preparation	
-Checking internet connectivity
-Checking update center connectivity
-Success
-ASM API	 Downloaded Successfully. Will be activated during the next boot
-JSON Path API	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Step API	 Downloaded Successfully. Will be activated during the next boot
-SCM API	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: API	 Downloaded Successfully. Will be activated during the next boot
-Script Security	 Downloaded Successfully. Will be activated during the next boot
-Caffeine API	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Supporting APIs	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Job	 Downloaded Successfully. Will be activated during the next boot
-Token Macro	 Downloaded Successfully. Will be activated during the next boot
-Build Timeout	 Downloaded Successfully. Will be activated during the next boot
-Ant	 Downloaded Successfully. Will be activated during the next boot
-Content Replace	 Downloaded Successfully. Will be activated during the next boot
-Display URL API	 Downloaded Successfully. Will be activated during the next boot
-Plain Credentials	 Downloaded Successfully. Will be activated during the next boot
-Credentials Binding	 Downloaded Successfully. Will be activated during the next boot
-Authentication Tokens API	 Downloaded Successfully. Will be activated during the next boot
-Joda Time API	 Downloaded Successfully. Will be activated during the next boot
-JavaBeans Activation Framework (JAF) API	 Downloaded Successfully. Will be activated during the next boot
-JAXB	 Downloaded Successfully. Will be activated during the next boot
-JSON API	 Downloaded Successfully. Will be activated during the next boot
-Jackson Annotations 2 API	 Downloaded Successfully. Will be activated during the next boot
-Jakarta Activation API	 Downloaded Successfully. Will be activated during the next boot
-SnakeYAML API	 Downloaded Successfully. Will be activated during the next boot
-Jakarta XML Binding API	 Downloaded Successfully. Will be activated during the next boot
-Woodstox Core API	 Downloaded Successfully. Will be activated during the next boot
-Jackson 2 API	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Model API	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: SCM Step	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Groovy	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Stage Step	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Declarative Extension Points API	 Downloaded Successfully. Will be activated during the next boot
-Docker Commons	 Downloaded Successfully. Will be activated during the next boot
-Durable Task	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Nodes and Processes	 Downloaded Successfully. Will be activated during the next boot
-Folders	 Downloaded Successfully. Will be activated during the next boot
-Variant	 Downloaded Successfully. Will be activated during the next boot
-Branch API	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Multibranch	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Groovy Libraries	 Downloaded Successfully. Will be activated during the next boot
-Jakarta Mail API	 Downloaded Successfully. Will be activated during the next boot
-Instance Identity	 Downloaded Successfully. Will be activated during the next boot
-Mailer	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Stage Tags Metadata	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Input Step	 Downloaded Successfully. Will be activated during the next boot
-Apache HttpComponents Client 4.x API	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Basic Steps	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Declarative	 Downloaded Successfully. Will be activated during the next boot
-Docker Pipeline	 Downloaded Successfully. Will be activated during the next boot
-Durable Task	 Success
-Plugin Utilities API	 Downloaded Successfully. Will be activated during the next boot
-Font Awesome API	 Downloaded Successfully. Will be activated during the next boot
-Bootstrap 5 API	 Downloaded Successfully. Will be activated during the next boot
-SnakeYAML Engine API	 Downloaded Successfully. Will be activated during the next boot
-Jackson 3 API	 Downloaded Successfully. Will be activated during the next boot
-JQuery3 API	 Downloaded Successfully. Will be activated during the next boot
-ECharts API	 Downloaded Successfully. Will be activated during the next boot
-OWASP Markup Formatter	 Downloaded Successfully. Will be activated during the next boot
-Prism API	 Downloaded Successfully. Will be activated during the next boot
-Checks API	 Downloaded Successfully. Will be activated during the next boot
-JUnit	 Downloaded Successfully. Will be activated during the next boot
-jsoup API	 Downloaded Successfully. Will be activated during the next boot
-Matrix Project	 Downloaded Successfully. Will be activated during the next boot
-Email Extension	 Downloaded Successfully. Will be activated during the next boot
-Email Ext Recipients Column	 Downloaded Successfully. Will be activated during the next boot
-Email Extension	 Success
-Email Extension Template	 Downloaded Successfully. Will be activated during the next boot
-Folders	 Success
-Generic Webhook Trigger	 Downloaded Successfully. Will be activated during the next boot
-OkHttp	 Downloaded Successfully. Will be activated during the next boot
-Mina SSHD API :: Common	 Downloaded Successfully. Will be activated during the next boot
-Mina SSHD API :: Core	 Downloaded Successfully. Will be activated during the next boot
-Git client	 Downloaded Successfully. Will be activated during the next boot
-Git	 Downloaded Successfully. Will be activated during the next boot
-Gradle	 Downloaded Successfully. Will be activated during the next boot
-Apache HttpComponents Client 5.x API	 Downloaded Successfully. Will be activated during the next boot
-HTTP Request	 Downloaded Successfully. Will be activated during the next boot
-Job Configuration History	 Downloaded Successfully. Will be activated during the next boot
-JUnit	 Success
-Mailer	 Success
-Matrix Project	 Success
-OWASP Markup Formatter	 Success
-Pipeline: Build Step	 Downloaded Successfully. Will be activated during the next boot
-Go back to the top page
-(you can start using the installed plugins right away)
+Name
+  ↓
+Released
+Installed
+Health
+
+Active Choices
+Version2.8.11
+User Interface
+Build Parameters
+This plug-in provides additional parameter types for jobs, that allow you to cascade changes and render images or other HTML elements instead of the traditional parameter.
+2 mo 10 days ago	2.8.1	97
 
 
-Restart Jenkins when installation is complete and no jobs are running
+Command Agent Launcher
+Version144.vb_6cb_566c6c04
+Agent Management
+Allows agents to be launched using a specified command.
+
+	18 days ago	1.37.1	100
+
+GitHub API
+Version1.330-492.v3941a_032db_2a_
+github
+Library plugins (for use by other plugins)
+This plugin provides GitHub API for other plugins.
+1 yr 3 mo ago	1.314-431.v78d72a_3fe4c3	97
+
+	7 days 18 hr ago	1.86.3	97
+
+GitHub
+Version1.48.0
+External Site/Tool Integrations
+github
+This plugin integrates GitHub to Jenkins.
+Applying this update will address security vulnerabilities in the currently installed version.
+18 days ago	1.37.1	100
+
+
+GitHub Branch Source
+Version1989.v8b_98b_d4859b_7
+pipeline
+github
+Source Code Management
+Multibranch projects and organization folders from GitHub. Maintained by CloudBees, Inc.
+Applying this update will address security vulnerabilities in the currently installed version.
+20 days ago	1703.vd5a_2b_29c6cdc	100
+
+	7 days 18 hr ago	1.86.3	97
+
+GitLab
+Version1.2186.v6437cc3d9cdf
+Build Triggers
+This plugin allows GitLab to trigger Jenkins builds and display their results in the GitLab UI.
+Applying this update will address security vulnerabilities in the currently installed version.
+2 days 20 hr ago	1.7.14	100
+
+GitLab API
+Version6.3.0-133.v302f2e9feb_85
+Library plugins (for use by other plugins)
+This plugin provides GitLab4J API for other plugins.
+1 mo 14 days ago	5.2.0-86.v1ed41a_9cf486	100
+
+GitLab Authentication
+Version1.31
+Authentication and User Management
+This is the an authentication plugin using gitlab OAuth.
+Applying this update will address security vulnerabilities in the currently installed version.
+1 mo 16 days ago	1.17	100
+
+Google OAuth Credentials
+Version1.346.v712b_a_e0d1e60
+This plugin implements the OAuth Credentials interfaces to surface Google Service Account credentials to Jenkins.
+11 mo ago	1.328.v6ea_0fb_df5f7b_	94
+
+LDAP
+Version825.v2fca_37dd5b_cb_
+Authentication and User Management
+Adds LDAP authentication to Jenkins
+Applying this update will address security vulnerabilities in the currently installed version.
+3 mo 28 days ago	682.v7b_544c9d1512	97
+
+
+Metrics
+Version4.2.37-494.v06f9a_939d33a_
+This plugin exposes the Metrics API to Jenkins plugins.
+11 mo ago	4.2.21-451.vd51df8df52ec	97
+
+PAM Authentication
+Version1.12
+Security
+Adds Unix Pluggable Authentication Module (PAM) support to Jenkins
+1 yr 9 mo ago	1.10	88
