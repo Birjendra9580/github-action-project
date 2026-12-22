@@ -1,6 +1,742 @@
-user# 
-root@jenkins-vm:/home/vvdn-user# tar -czpf /var/backups/jenkins-pre-core-upgrade/system-config.tar.gz -C / etc var/spool/cron root/.ssh
-root@jenkins-vm:/home/vvdn-user# dpkg-query -W -f='${binary:Package} ${Version}\n' > /var/backups/jenkins-pre-core-upgrade/packages-before.txt
-root@jenkins-vm:/home/vvdn-user# dpkg-query -W -f='${Version}\n' jenkins
-2.387.3
-root@jenkins-vm:/home/vvdn-user# 
+	Released
+Installed
+Health
+
+Active Choices
+Version2.8.11
+User Interface
+Build Parameters
+This plug-in provides additional parameter types for jobs, that allow you to cascade changes and render images or other HTML elements instead of the traditional parameter.
+2 mo 10 days ago	2.8.1	97
+
+Ant
+Version536.vd42b_474b_74b_f
+Build Tools
+Adds Apache Ant support to Jenkins
+23 days ago	487.vd79d090d4ea_e	96
+
+Apache HttpComponents Client 4.x API
+Version4.5.14-269.vfa_2321039a_83
+Library plugins (for use by other plugins)
+Bundles Apache HttpComponents Client 4.x and allows it to be used by Jenkins plugins.
+1 yr 10 mo ago	4.5.14-208.v438351942757	93
+
+Authentication Tokens API
+Version1.144.v5ff4a_5ec5c33
+This plugin provides an API for converting credentials into authentication tokens in Jenkins.
+1 yr 4 mo ago	1.53.v1c90fd9191a_b_	94
+
+Bootstrap 5 API
+Version5.3.9-1156.va_4c7fef67c56
+Library plugins (for use by other plugins)
+Provides Bootstrap 5 for Jenkins Plugins. Bootstrap is (according to their self-perception) the world’s most popular front-end component library to build responsive, mobile-first projects on the web.
+27 days ago	5.3.2-3	96
+
+Branch API
+Version2.1303.v9f3b_95dc329d
+Library plugins (for use by other plugins)
+This plugin provides an API for multiple branch based projects.
+3 mo 1 day ago	2.1105.v472604208c55	100
+
+Build Timeout
+Version1.41
+Build Wrappers
+This plugin allows you to automatically terminate a build if it's taking too long.
+4 mo 15 days ago	1.31	100
+
+Caffeine API
+Version3.3.1-214.v18eb_56b_34920
+Library plugins (for use by other plugins)
+Caffeine api plugin for use by other Jenkins plugins.
+2 mo 3 days ago	3.1.8-133.v17b_1ff2e0599	100
+
+Checks API
+Version441.v54e82638ca_71
+Build Notifiers
+Build Reports
+Library plugins (for use by other plugins)
+Other Post-Build Actions
+This plugin defines an API for Jenkins to publish checks to SCM platforms.
+1 mo 6 days ago	2.0.2	98
+
+Command Agent Launcher
+Version144.vb_6cb_566c6c04
+Agent Management
+Allows agents to be launched using a specified command.
+1 mo 24 days ago	100.v2f6722292ee8	97
+
+Content Replace
+Version1.8.2
+This plugin allows you to replace file content with regex expressions.
+3 yr 4 mo ago	1.8.0	82
+
+Credentials Binding
+Version728.v902a_273b_8947
+Build Wrappers
+credentials
+Allows credentials to be bound to environment variables for use from miscellaneous build steps.
+Applying this update will address security vulnerabilities in the currently installed version.
+5 mo 15 days ago	604.vb_64480b_c56ca_	97
+
+Display URL API
+Version2.226.vff1391f4a_9c4
+User Interface
+Library plugins (for use by other plugins)
+Provides the DisplayURLProvider extension point to provide alternate URLs for use in notifications.
+23 days ago	2.204.vf6fddd8a_8b_e9	97
+
+Docker Commons
+Version477.v289085a_b_6896
+Library plugins (for use by other plugins)
+docker
+Provides the common shared functionality for various Docker-related plugins.
+5 mo 4 days ago	419.v8e3cd84ef49c	97
+
+Docker Pipeline
+Version711.v9a_769b_0e1007
+pipeline
+DevOps
+Deployment
+docker
+Build and use Docker containers from pipelines.
+17 hr ago	563.vd5d2e5c4007f	98
+
+Durable Task
+Version693.v48cb_3a_dd448a_
+Build Tools
+Library plugins (for use by other plugins)
+Library offering an extension point for processes which can run outside of Jenkins yet be monitored.
+9 days 7 hr ago	507.v050055d0cb_dd	100
+
+ECharts API
+Version6.1.0-1392.v4a_7d145e6d11
+Library plugins (for use by other plugins)
+Provides ECharts for Jenkins Plugins, a JavaScript visualization tool to create intuitive, interactive, and highly-customizable charts.
+8 days 18 hr ago	5.4.0-7	96
+
+Email Ext Recipients Column
+Version72.v546836954562
+List view columns
+emailext
+This plugin is a sample to explain how to write a Jenkins plugin.
+This plugin is up for adoption! We are looking for new maintainers. Visit our Adopt a Plugin initiative for more information.
+1 yr 10 mo ago	27.vb_9404db_b_018d	80
+
+Email Extension
+Version2096.vb_ed60b_4f19a_5
+Build Tools
+Build Notifiers
+email
+This plugin is a replacement for Jenkins's email publisher. It allows to configure every aspect of email notifications: when an email is sent, who should receive it and what the email says
+Applying this update will address security vulnerabilities in the currently installed version.
+9 days 10 hr ago	2.97	97
+
+Email Extension Template
+Version263.v2fe056038c08
+User Interface
+Build Notifiers
+emailext
+Other Post-Build Actions
+email
+This plugin allows administrators to create global templates for the Extended Email Publisher.
+29 days ago	1.5	100
+
+Extended Choice Parameter
+Version404.v5f70da_ef68c6
+Build Parameters
+Adds extended functionality to Choice parameter
+Warning: This plugin version may not be safe to use. Please review the following security notices:
+Stored XSS vulnerability
+Stored XSS vulnerability
+Arbitrary JSON and property file read vulnerability
+CSRF vulnerability and missing permission checks allow SSRF
+This plugin is deprecated. In general, this means that it is either obsolete, no longer being developed, or may no longer work. Learn more.
+1 day 12 hr ago	382.v5697b_32134e8	47
+
+Extensible Choice Parameter
+Version265.vdd26b_27b_a_d52
+Groovy-related
+User Interface
+Build Parameters
+Extensible Choice Parameter provides several ways to retrieve choices, including the way to share choices among all jobs.
+Applying this update will address security vulnerabilities in the currently installed version.
+19 days ago	1.8.1	100
+
+Folders
+Version6.1107.v31f8955765c8
+User Interface
+Miscellaneous
+This plugin allows users to create "folders" to organize jobs. Users can define custom taxonomies (like by project type, organization type etc). Folders are nestable and you can define views within folders. Maintained by CloudBees, Inc.
+Applying this update will address security vulnerabilities in the currently installed version.
+1 mo 23 days ago	6.815.v0dd5a_cb_40e0e	100
+
+Font Awesome API
+Version7.3.1-1013.v0835a_879ec6d
+Library plugins (for use by other plugins)
+Provides Font Awesome 6 for Jenkins Plugins. Font Awesome has vector icons and social logos. It is the web's most popular icon set and toolkit with more than 1700 free icons.
+5 mo 4 days ago	6.5.1-2	96
+
+Generic Webhook Trigger
+Version2.5.2
+notification
+github
+webhook
+Build Parameters
+gitlab
+Build Triggers
+bitbucket
+bitbucket-server
+jira
+Can receive any HTTP request, extract any values from JSON or XML and trigger a job with those values available as variables. Works with GitHub, GitLab, Bitbucket, Jira and many more.
+Applying this update will address security vulnerabilities in the currently installed version.
+7 days 17 hr ago	1.86.3	97
+
+Git
+Version5.11.1
+git
+Source Code Management
+This plugin integrates Git with Jenkins.
+Applying this update will address security vulnerabilities in the currently installed version.
+20 days ago	5.0.2	100
+
+Git client
+Version6.7.3
+Library plugins (for use by other plugins)
+Utility plugin for Git support in Jenkins
+Applying this update will address security vulnerabilities in the currently installed version.
+11 days ago	4.2.0	100
+
+GitHub
+Version1.48.0
+External Site/Tool Integrations
+github
+This plugin integrates GitHub to Jenkins.
+Applying this update will address security vulnerabilities in the currently installed version.
+18 days ago	1.37.1	100
+
+GitHub API
+Version1.330-492.v3941a_032db_2a_
+github
+Library plugins (for use by other plugins)
+This plugin provides GitHub API for other plugins.
+1 yr 3 mo ago	1.314-431.v78d72a_3fe4c3	97
+
+GitHub Branch Source
+Version1989.v8b_98b_d4859b_7
+pipeline
+github
+Source Code Management
+Multibranch projects and organization folders from GitHub. Maintained by CloudBees, Inc.
+Applying this update will address security vulnerabilities in the currently installed version.
+20 days ago	1703.vd5a_2b_29c6cdc	100
+
+GitLab
+Version1.2186.v6437cc3d9cdf
+Build Triggers
+This plugin allows GitLab to trigger Jenkins builds and display their results in the GitLab UI.
+Applying this update will address security vulnerabilities in the currently installed version.
+2 days 19 hr ago	1.7.14	100
+
+GitLab API
+Version6.3.0-133.v302f2e9feb_85
+Library plugins (for use by other plugins)
+This plugin provides GitLab4J API for other plugins.
+1 mo 14 days ago	5.2.0-86.v1ed41a_9cf486	100
+
+GitLab Authentication
+Version1.31
+Authentication and User Management
+This is the an authentication plugin using gitlab OAuth.
+Applying this update will address security vulnerabilities in the currently installed version.
+1 mo 16 days ago	1.17	100
+
+GitLab Branch Source
+Version751.v1c8069c57e13
+Provides branch source and folder organization functionality for GitLab Repositories in Jenkins
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+20 days ago	660.vd45c0f4c0042	96
+
+Google OAuth Credentials
+Version1.346.v712b_a_e0d1e60
+This plugin implements the OAuth Credentials interfaces to surface Google Service Account credentials to Jenkins.
+11 mo ago	1.328.v6ea_0fb_df5f7b_	94
+
+Gradle
+Version2.22.1283.v53b_41fe4cb_d9
+Build Tools
+This plugin allows Jenkins to invoke Gradle build scripts directly.
+1 mo 2 days ago	2.7	96
+
+Handy Uri Templates 2.x API
+Version2.1.8-38.vcea_5d521d5f3
+Library plugins (for use by other plugins)
+Bundles Handy Uri Templates 2.x and allows it to be used by Jenkins plugins
+1 yr 0 mo ago	2.1.8-22.v77d5b_75e6953	94
+
+HTTP Request
+Version1.709.vefa_1b_db_d81a_e
+Build Tools
+This plugin sends a http request to an url with some parameters
+1 day 12 hr ago	1.18	100
+
+Instance Identity
+Version203.v15e81a_1b_7a_38
+Maintains an RSA key pair that can serve as a foundation of authentication when communicating with Jenkins
+1 yr 9 mo ago	142.v04572ca_5b_265	92
+
+Jackson 2 API
+Version2.22.4-449.v4ee9f4ec4123
+Library plugins (for use by other plugins)
+This plugin exposes the Jackson 2 JSON APIs to other Jenkins plugins.
+1 mo 26 days ago	2.15.3-363.v82c51b_de9f60	100
+
+Jakarta Activation API
+Version2.1.4-1
+Library plugins (for use by other plugins)
+This plugin provides the Jakarta Activation API for other plugins.
+1 yr 1 mo ago	2.0.1-3	95
+
+Jakarta Mail API
+Version2.1.5-1
+Library plugins (for use by other plugins)
+This plugin provides the Jakarta Mail API for other plugins.
+Applying this update will address security vulnerabilities in the currently installed version.
+1 yr 1 mo ago	2.0.1-3	93
+
+Java JSON Web Token (JJWT)
+Version0.13.0-141.vd58b_a_9592b_6c
+Bundles the Java JSON Web Token (JJWT) library.
+8 mo 4 days ago	0.11.5-77.v646c772fddb_0	97
+
+JavaBeans Activation Framework (JAF) API
+Version1.2.0-8
+Library plugins (for use by other plugins)
+This plugin provides the JavaBeans Activation Framework (JAF) API for other plugins.
+1 yr 10 mo ago	1.2.0-6	93
+
+JavaMail API
+Version1.6.2-11
+Library plugins (for use by other plugins)
+This plugin provides the JavaMail API for other plugins.
+1 yr 10 mo ago	1.6.2-9	93
+
+JAXB
+Version2.3.9-143.v5979df3304e6
+Library plugins (for use by other plugins)
+JAXB packaging for more transparent Java 9+ compatibility
+11 mo ago	2.3.8-1	97
+
+Jersey 2 API
+Version2.48-180.ve47b_264f849b_
+Library plugins (for use by other plugins)
+This plugin provides the JAX-RS 2.1 and Jersey 2 APIs for other plugins.
+8 mo 24 days ago	2.39.1-1	97
+
+Job Configuration History
+Version1380.v762185b_9a_793
+User Interface
+Miscellaneous
+Job history plugin for Jenkins.
+Applying this update will address security vulnerabilities in the currently installed version.
+3 mo 25 days ago	1229.v3039470161a_d	96
+
+JQuery3 API
+Version3.8.0-763.vde263c2767db_
+Library plugins (for use by other plugins)
+Provides jQuery 3 for Jenkins Plugins. jQuery is a fast, small, and feature-rich JavaScript library.
+17 days ago	3.7.1-1	96
+
+JUnit
+Version1458.1460.vd53b_087eeb_2c
+Build Reports
+Allows JUnit-format test results to be published.
+1 mo 9 days ago	1265.v65b_14fa_f12f0	100
+
+Kubernetes
+Version4568.v451eb_61b_83ea_
+Cloud Providers
+Cluster Management
+kubernetes
+Agent Management
+This plugin integrates Jenkins with Kubernetes
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Credentials (0.10.0)
+Kubernetes Client API (6.4.1-215.v2ed17097a_8e9)
+6 days 14 hr ago	3937.vd7b_82db_e347b_	97
+
+Kubernetes CLI
+Version1.375.v8001982544ba
+kubernetes
+Configure kubectl for Kubernetes
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Credentials (0.10.0)
+10 mo ago	1.12.0	100
+
+Kubernetes Client API
+Version7.3.1-256.v788a_0b_787114
+kubernetes
+Library plugins (for use by other plugins)
+Kubernetes Client API plugin for use by other Jenkins plugins.
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are affected by this:
+Kubernetes Credentials (0.10.0)
+Kubernetes (3937.vd7b_82db_e347b_)
+Kubernetes Credentials Provider (1.225.v14f9e6b_28f53)
+1 yr 5 mo ago	6.4.1-215.v2ed17097a_8e9	90
+
+Kubernetes Credentials
+Version207.v492f58828b_ed
+kubernetes
+credentials
+Common classes for Kubernetes credentials
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are affected by this:
+Kubernetes CLI (1.12.0)
+Kubernetes (3937.vd7b_82db_e347b_)
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Client API (6.4.1-215.v2ed17097a_8e9)
+11 mo ago	0.10.0	97
+
+Kubernetes Credentials Provider
+Version1.324.v5271cd145cb_1
+kubernetes
+credentials
+Provides a read only credentials store backed by Kubernetes.
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Client API (6.4.1-215.v2ed17097a_8e9)
+1 mo 24 days ago	1.225.v14f9e6b_28f53	94
+
+LDAP
+Version825.v2fca_37dd5b_cb_
+Authentication and User Management
+Adds LDAP authentication to Jenkins
+Applying this update will address security vulnerabilities in the currently installed version.
+3 mo 28 days ago	682.v7b_544c9d1512	97
+
+Mailer
+Version534.v1b_36f5864073
+Build Tools
+email
+This plugin allows you to configure email notifications for build results.
+9 mo 3 days ago	457.v3f72cb_e015e5	97
+
+Matrix Authorization Strategy
+Version3.3
+Security
+Authentication and User Management
+Offers matrix-based security authorization strategies (global and per-project).
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+5 mo 10 days ago	3.1.7	100
+
+Matrix Project
+Version954.v656d2cf610c4
+Miscellaneous
+Multi-configuration (matrix) project type.
+Applying this update will address security vulnerabilities in the currently installed version.
+29 days ago	789.v57a_725b_63c79	100
+
+Metrics
+Version4.2.37-494.v06f9a_939d33a_
+This plugin exposes the Metrics API to Jenkins plugins.
+11 mo ago	4.2.21-451.vd51df8df52ec	97
+
+Mina SSHD API :: Common
+Version2.20.1-199.v8ce76b_c93542
+Provides the Common module of Apache Mina SSHD to plugins.
+1 mo 16 days ago	2.10.0-69.v28e3e36d18eb_	100
+
+Mina SSHD API :: Core
+Version2.20.1-199.v8ce76b_c93542
+Provides the Core module of Apache Mina SSHD to plugins.
+1 mo 16 days ago	2.10.0-69.v28e3e36d18eb_	100
+
+OAuth Credentials
+Version0.668.vb_431feb_d8a_4e
+Provides interfaces for OAuth credentials in Jenkins.
+2 mo 12 days ago	0.646.v02b_66dc03d2e	96
+
+OkHttp
+Version5.5.0-242.v1482d48d3ea_3
+This plugin provides OkHttp for other plugins.
+2 mo 3 days ago	4.10.0-132.v7a_7b_91cef39c	100
+
+Oracle Java SE Development Kit Installer
+Version105.v6cc391d48d4c
+Allows the Oracle Java SE Development Kit (JDK) to be installed via download from Oracle's website.
+23 days ago	66.vd8fa_64ee91b_d	100
+
+OWASP Markup Formatter
+Version173.v680e3a_b_69ff3
+Security
+Uses the OWASP Java HTML Sanitizer to allow safe-seeming HTML markup to be entered in project descriptions and the like.
+1 yr 10 mo ago	162.v0e6ec0fcfcf6	93
+
+PAM Authentication
+Version1.12
+Security
+Adds Unix Pluggable Authentication Module (PAM) support to Jenkins
+1 yr 9 mo ago	1.10	88
+
+Pipeline
+Version608.v67378e9d3db_1
+Command Line Interface
+Agent Management
+Build Triggers
+Miscellaneous
+A suite of plugins that lets you orchestrate automation, simple or complex. See Pipeline as Code with Jenkins for more details.
+1 yr 9 mo ago	596.v8c21c963d92d	93
+
+Pipeline Graph Analysis
+Version254.v0f63a_a_447dca_
+Library plugins (for use by other plugins)
+Provides a REST API to access pipeline and pipeline run data.
+10 mo ago	202.va_d268e64deb_3	95
+
+Pipeline: API
+Version1429.v7a_1b_efb_a_f7c5
+Library plugins (for use by other plugins)
+Miscellaneous
+Plugin that defines Pipeline API.
+2 mo 0 days ago	1291.v51fd2a_625da_7	97
+
+Pipeline: Basic Steps
+Version1135.va_71e373564a_3
+pipeline
+Miscellaneous
+Commonly used steps for Pipelines.
+5 days 4 hr ago	1017.vb_45b_302f0cea_	100
+
+Pipeline: Build Step
+Version609.v509153b_3e9ed
+Miscellaneous
+Adds the Pipeline step build to trigger builds of other jobs.
+Applying this update will address security vulnerabilities in the currently installed version.
+17 days ago	491.v1fec530da_858	100
+
+Pipeline: Declarative
+Version2.2296.vdf475b_647b_d8
+pipeline
+Miscellaneous
+An opinionated, declarative Pipeline.
+Applying this update will address security vulnerabilities in the currently installed version.
+7 days 15 hr ago	2.2133.ve46a_6113dfc3	96
+
+Pipeline: Declarative Extension Points API
+Version2.2296.vdf475b_647b_d8
+pipeline
+APIs for extension points used in Declarative Pipelines.
+7 days 15 hr ago	2.2133.ve46a_6113dfc3	96
+
+Pipeline: GitHub Groovy Libraries
+Version65.v203688e7727e
+pipeline
+github
+Allows Pipeline Groovy libraries to be loaded on the fly from GitHub.
+1 yr 10 mo ago	42.v0739460cda_c4	91
+
+Pipeline: Groovy
+Version4408.vea_33348fc2a_f
+pipeline
+Miscellaneous
+Pipeline execution engine based on continuation passing style transformation of Groovy scripts.
+Applying this update will address security vulnerabilities in the currently installed version.
+2 days 5 hr ago	3668.v1763b_b_6ccffd	100
+
+Pipeline: Groovy Libraries
+Version822.vc95f70dea_db_7
+pipeline
+Library plugins (for use by other plugins)
+Libraries for Pipeline scripts allowing logic to be shared across jobs.
+Applying this update will address security vulnerabilities in the currently installed version.
+2 mo 10 days ago	656.va_a_ceeb_6ffb_f7	100
+
+Pipeline: Input Step
+Version569.v0f8e151653c2
+Miscellaneous
+Adds the Pipeline step input to wait for human input or approval.
+Applying this update will address security vulnerabilities in the currently installed version.
+20 days ago	468.va_5db_051498a_4	97
+
+Pipeline: Job
+Version1624.ve973eb_34e031
+pipeline
+Miscellaneous
+Defines a new job type for pipelines and provides their generic user interface.
+1 mo 13 days ago	1301.v054d9cea_9593	100
+
+Pipeline: Milestone Step
+Version152.v6e22b_8cfc66c
+Plugin that provides the milestone step
+8 mo 19 days ago	111.v449306f708b_7	97
+
+Pipeline: Model API
+Version2.2296.vdf475b_647b_d8
+pipeline
+Miscellaneous
+Model API for Declarative Pipeline.
+7 days 15 hr ago	2.2133.ve46a_6113dfc3	96
+
+Pipeline: Multibranch
+Version842.v3a_b_59b_57b_e6e
+pipeline
+Source Code Management related
+Miscellaneous
+Enhances Pipeline plugin to handle branches better by automatically grouping builds from different branches.
+Applying this update will address security vulnerabilities in the currently installed version.
+3 mo 14 days ago	746.v05814d19c001	100
+
+Pipeline: Nodes and Processes
+Version1479.v56e587f413a_7
+pipeline
+Miscellaneous
+Pipeline steps locking agents and workspaces, and running external processes that may survive a Jenkins restart or agent reconnection.
+7 mo 13 days ago	1246.v5524618ea_097	97
+
+Pipeline: REST API
+Version2.41
+User Interface
+Provides a REST API to access pipeline and pipeline run data.
+8 mo 7 days ago	2.34	100
+
+Pipeline: SCM Step
+Version487.v41313a_96b_65d
+Source Code Management related
+Source Code Management
+Miscellaneous
+Adds a Pipeline step to check out or update working sources from various SCMs (version control).
+3 mo 19 days ago	408.v7d5b_135a_b_d49	100
+
+Pipeline: Stage Step
+Version345.va_96187909426
+pipeline
+Miscellaneous
+Adds the Pipeline step stage to delineate portions of a build.
+8 mo 19 days ago	305.ve96d0205c1c6	97
+
+Pipeline: Stage Tags Metadata
+Version2.2296.vdf475b_647b_d8
+pipeline
+Miscellaneous
+Library plugin for Pipeline stage tag metadata.
+7 days 15 hr ago	2.2133.ve46a_6113dfc3	96
+
+Pipeline: Stage View
+Version2.41
+User Interface
+Pipeline Stage View Plugin.
+8 mo 7 days ago	2.32	97
+
+Pipeline: Step API
+Version741.v5263d8b_93a_2b_
+Library plugins (for use by other plugins)
+Miscellaneous
+API for asynchronous build step primitive.
+5 days 5 hr ago	639.v6eca_cd8c04a_a_	100
+
+Pipeline: Supporting APIs
+Version1035.v6a_23b_e298a_5d
+Library plugins (for use by other plugins)
+Miscellaneous
+Common utility implementations to build Pipeline Plugin
+1 mo 9 days ago	920.v59f71ce16f04	100
+
+Plain Credentials
+Version199.v9f8e1f741799
+Library plugins (for use by other plugins)
+Allows use of plain strings and files as credentials.
+Applying this update will address security vulnerabilities in the currently installed version.
+1 yr 5 mo ago	143.v1b_df8b_d3b_e48	94
+
+Plugin Utilities API
+Version7.1450.v332b_9d8a_c2df
+Library plugins (for use by other plugins)
+Provides utility classes that can be used to accelerate plugin development.
+7 days 4 hr ago	3.8.0	96
+
+Post build task
+Version78.v24529f1f5cdb_
+Build Tools
+Other Post-Build Actions
+Allows to execute a batch/shell task depending on the build log output.
+1 yr 6 mo ago	1.9	94
+
+Prometheus metrics
+Version886.v7c990f6321f3
+monitoring
+Miscellaneous
+Jenkins Prometheus Plugin expose an endpoint (default /prometheus) with metrics where a Prometheus Server can scrape.
+9 days 12 hr ago	787.v52e8f47488fc	96
+
+Resource Disposer
+Version0.25
+Dispose resources asynchronously. Utility plugin for resources that require more retries or take a long time to delete
+2 yr 1 mo ago	0.22	90
+
+SCM API
+Version732.v830c71a_cfed3
+Library plugins (for use by other plugins)
+Source Code Management
+This plugin provides a new enhanced API for interacting with SCM systems.
+29 days ago	676.v886669a_199a_a_	100
+
+Script Security
+Version1436.1438.v3dc5ef7d16f2
+Security
+Library plugins (for use by other plugins)
+Allows Jenkins administrators to control what in-process scripts can be run by less-privileged users.
+Applying this update will address security vulnerabilities in the currently installed version.
+1 mo 3 days ago	1313.v7a_6067dc7087	100
+
+SnakeYAML API
+Version2.7-152.vc672728cf536
+Library plugins (for use by other plugins)
+This plugin provides org.yaml:snakeyaml:2.7 for other plugins.
+2 mo 17 days ago	1.33-95.va_b_a_e3e47b_fa_4	98
+
+SSH Agent
+Version436.v00f1f2d49128
+credentials
+This plugin allows you to provide SSH credentials to builds via a ssh-agent in Jenkins.
+20 days ago	333.v878b_53c89511	100
+
+SSH server
+Version3.384.vc89b_5e138cf9
+Adds SSH server functionality to Jenkins, exposing CLI commands through it.
+10 mo ago	3.303.vefc7119b_ec23	97
+
+ThinBackup
+Version2.1.5
+Miscellaneous
+Backups the most important global and job specific configuration files.
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+4 mo 0 days ago	1.18	100
+
+Timestamper
+Version1042.v7996c05c9c96
+Build Wrappers
+Adds timestamps to the Console Output
+6 days 11 hr ago	1.25	100
+
+Token Macro
+Version477.vd4f0dc3cb_cf1
+This plug-in adds reusable macro expansion capability for other plug-ins to use.
+1 yr 4 mo ago	359.vb_cde11682e0c	94
+
+Variant
+Version70.va_d9f17f859e0
+This user-invisible library plugin allows other multi-modal plugins to behave differently depending on where they run.
+1 yr 10 mo ago	60.v7290fc0eb_b_cd	93
+
+Workspace Cleanup
+Version0.49
+Build Wrappers
+Other Post-Build Actions
+This plugin deletes the project workspace when invoked.
+1 yr 4 mo ago	0.45	97
