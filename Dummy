@@ -1,12 +1,33 @@
+Manage Jenkins
+Search settings
 
-Preparation	
-Checking internet connectivity
-Checking update center connectivity
-Success
-Kubernetes Client API	 Downloaded Successfully. Will be activated during the next boot
-Kubernetes Credentials	 Downloaded Successfully. Will be activated during the next boot
-Kubernetes	 Downloaded Successfully. Will be activated during the next boot
-Kubernetes CLI	 Downloaded Successfully. Will be activated during the next boot
-Kubernetes Client API	 Success
-Kubernetes Credentials	 Success
-Kubernetes Credentials Provider	 Downloaded Successfully. Will be activated during the next boot
+The following installed plugins are deprecated
+Extended Choice Parameter Plugin
+Python Plugin
+In general, this means that these plugins are either obsolete, no longer being developed, or may no longer work.
+See the linked web pages for further information about the cause for the deprecation, and suggestions on how to proceed.
+
+Credentials from Kubernetes Secrets will not be available.See the log for more details.
+View
+Plugin manager
+
+Warnings have been published for the following currently installed components:
+Extended Choice Parameter Plugin 382.v5697b_32134e8
+Stored XSS vulnerability (no fix available)
+Stored XSS vulnerability (no fix available)
+Arbitrary JSON and property file read vulnerability (no fix available)
+CSRF vulnerability and missing permission checks allow SSRF (no fix available)
+No fixes for these issues are available. It is recommended that you review the security advisory and apply mitigations if possible, or uninstall this plugin.
+
+plugin - 
+Extended Choice Parameter
+Version404.v5f70da_ef68c6
+Build Parameters
+Adds extended functionality to Choice parameter
+Warning: This plugin version may not be safe to use. Please review the following security notices:
+Stored XSS vulnerability
+Stored XSS vulnerability
+Arbitrary JSON and property file read vulnerability
+CSRF vulnerability and missing permission checks allow SSRF
+This plugin is deprecated. In general, this means that it is either obsolete, no longer being developed, or may no longer work. Learn more.
+1 day 14 hr ago	382.v5697b_32134e8	47
