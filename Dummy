@@ -1,51 +1,152 @@
-command output- 
-user# 
-root@jenkins-vm:/home/vvdn-user# sudo grep -RniE \
-'com\.cloudbees\.plugins\.credentials\.|com\.cloudbees\.hudson\.plugins\.folder\.properties\.|com\.cenqua\.hudson\.plugins\.|com\.cloudbees\.plugins\.extended__choice__parameter\.|org\.jenkinsci\.plugins\.kubernetes\.|gitlab.*branch' \
-/var/lib/jenkins/jobs /var/lib/jenkins/config.xml 2>/dev/null | head -100
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/config.xml:238:                    checkout scmGit(branches: [[name: &quot;*/${ricinfra_branch}&quot;]], extensions: [[$class: &apos;CloneOption&apos;, depth: 1, noTags: true, shallow: true, timeout: 120]], userRemoteConfigs: [[credentialsId: &apos;583ff29c-6ae8-40d5-8636-0facd466eae3&apos;, url: &apos;https://gitlab.vvdntech.com:8081/cdti_ricx/ric_infra.git&apos;, refspec: &quot;+refs/heads/${ricinfra_branch}:refs/remotes/origin/${ricinfra_branch}&quot;]])
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1003/build.xml:177:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1003/build.xml:179:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1003/build.xml:358:                    checkout scmGit(branches: [[name: &quot;*/${ricinfra_branch}&quot;]], extensions: [[$class: &apos;CloneOption&apos;, depth: 1, noTags: true, shallow: true, timeout: 120]], userRemoteConfigs: [[credentialsId: &apos;583ff29c-6ae8-40d5-8636-0facd466eae3&apos;, url: &apos;https://gitlab.vvdntech.com:8081/cdti_ricx/ric_infra.git&apos;, refspec: &quot;+refs/heads/${ricinfra_branch}:refs/remotes/origin/${ricinfra_branch}&quot;]])
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1004/build.xml:177:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1004/build.xml:179:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1004/build.xml:358:                    checkout scmGit(branches: [[name: &quot;*/${ricinfra_branch}&quot;]], extensions: [[$class: &apos;CloneOption&apos;, depth: 1, noTags: true, shallow: true, timeout: 120]], userRemoteConfigs: [[credentialsId: &apos;583ff29c-6ae8-40d5-8636-0facd466eae3&apos;, url: &apos;https://gitlab.vvdntech.com:8081/cdti_ricx/ric_infra.git&apos;, refspec: &quot;+refs/heads/${ricinfra_branch}:refs/remotes/origin/${ricinfra_branch}&quot;]])
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1005/build.xml:177:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1005/build.xml:179:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-/var/lib/jenkins/jobs/nearrtric-DEV-10.20/builds/1005/build.xml:358:                    checkout scmGit(branches: [[name: &quot;*/${ricinfra_branch}&quot;]], extensions: [[$class: &apos;CloneOption&apos;, depth: 1, noTags: true, shallow: true, timeout: 120]], userRemoteConfigs: [[credentialsId: &apos;583ff29c-6ae8-40d5-8636-0facd466eae3&apos;, url: &apos;https://gitlab.vvdntech.com:8081/cdti_ricx/ric_infra.git&apos;, refspec: &quot;+refs/heads/${ricinfra_branch}:refs/remotes/origin/${ricinfra_branch}&quot;]])
-/var/lib/jenkins/jobs/terraform-automation/builds/107/build.xml:197:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1254.vb_96f366e7b_a_d">
-/var/lib/jenkins/jobs/terraform-automation/builds/107/build.xml:199:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/837/build.xml:89:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
-/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/837/build.xml:91:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/838/build.xml:89:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
-/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/838/build.xml:91:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/836/build.xml:89:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
-/var/lib/jenkins/jobs/nearrtric-DEV-xapps-10.20/builds/836/build.xml:91:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-/var/lib/jenkins/jobs/NON-DEMO/builds/6/build.xml:134:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1254.vb_96f366e7b_a_d">
-/var/lib/jenkins/jobs/NON-DEMO/builds/6/build.xml:136:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-/var/lib/jenkins/jobs/nonrtric-services-10.14/builds/479/build.xml:137:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1319.v7eb_51b_3a_c97b_">
-/var/lib/jenkins/jobs/nonrtric-services-10.14/builds/479/build.xml:139:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-/var/lib/jenkins/jobs/NEAR-DEMO/builds/39/build.xml:140:    <com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder plugin="credentials@1254.vb_96f366e7b_a_d">
-/var/lib/jenkins/jobs/NEAR-DEMO/builds/39/build.xml:142:    </com.cloudbees.plugins.credentials.builds.CredentialsParameterBinder>
-root@jenkins-vm:/home/vvdn-user# 
+Manage Jenkins
+Search settings
 
+The following installed plugins are deprecated
+Extended Choice Parameter Plugin
+Python Plugin
+In general, this means that these plugins are either obsolete, no longer being developed, or may no longer work.
+See the linked web pages for further information about the cause for the deprecation, and suggestions on how to proceed.
 
+Credentials from Kubernetes Secrets will not be available.See the log for more details.
+More Info
 
-plugin related output- 
-Extensible Choice Parameter	 Downloaded Successfully. Will be activated during the next boot
-GitLab Authentication	 Downloaded Successfully. Will be activated during the next boot
-LDAP	 Downloaded Successfully. Will be activated during the next boot
-Oracle Java SE Development Kit Installer	 Downloaded Successfully. Will be activated during the next boot
-PAM Authentication	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Milestone Step	 Downloaded Successfully. Will be activated during the next boot
-Pipeline	 Downloaded Successfully. Will be activated during the next boot
-Pipeline Graph Analysis	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: GitHub Groovy Libraries	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: REST API	 Downloaded Successfully. Will be activated during the next boot
-Pipeline: Stage View	 Downloaded Successfully. Will be activated during the next boot
-Post build task	 Downloaded Successfully. Will be activated during the next boot
-Prometheus metrics	 Downloaded Successfully. Will be activated during the next boot
-Resource Disposer	 Downloaded Successfully. Will be activated during the next boot
-SSH Agent	 Downloaded Successfully. Will be activated during the next boot
-SSH server	 Downloaded Successfully. Will be activated during the next boot
-Workspace Cleanup	 Downloaded Successfully. Will be activated during the next boot
+Java 21 end of life in Jenkins
+You are running Jenkins on Java 21, support for which will end on or after Sep 30, 2027. Refer to the documentation for more details.
+More Info
+
+Operating system end of life monitor
+You are running Jenkins on Ubuntu 22.04.5 LTS. Jenkins will no longer support Ubuntu 22.04.5 LTS after 2027-04-01.
+
+Please plan your upgrade to a supported operating system before 2027-04-01.
+
+Refer to the documentation for details.
+
+View
+Plugin manager
+
+Warnings have been published for the following currently installed components:
+Extended Choice Parameter Plugin 382.v5697b_32134e8
+Stored XSS vulnerability (no fix available)
+Stored XSS vulnerability (no fix available)
+Arbitrary JSON and property file read vulnerability (no fix available)
+CSRF vulnerability and missing permission checks allow SSRF (no fix available)
+No fixes for these issues are available. It is recommended that you review the security advisory and apply mitigations if possible, or uninstall this plugin.
+Matrix Authorization Strategy Plugin 3.1.7
+Unsafe deserialization allows invoking parameterless constructors
+A fix for this issue is available. Go to the plugin manager to update the plugin.
+ThinBackup 1.18
+Improper access control
+A fix for this issue is available. Go to the plugin manager to update the plugin.
+GitLab Branch Source Plugin 660.vd45c0f4c0042
+CSRF vulnerability
+Missing permission checks allow enumerating GitLab project paths
+Non-constant time webhook token comparison
+Shared projects are unconditionally discovered
+Fixes for all of these issues are available. Go to the plugin manager to update the plugin.
+
+pending plugings-
+Name
+  ↓
+Released
+Installed
+Health
+
+Extended Choice Parameter
+Version404.v5f70da_ef68c6
+Build Parameters
+Adds extended functionality to Choice parameter
+Warning: This plugin version may not be safe to use. Please review the following security notices:
+Stored XSS vulnerability
+Stored XSS vulnerability
+Arbitrary JSON and property file read vulnerability
+CSRF vulnerability and missing permission checks allow SSRF
+This plugin is deprecated. In general, this means that it is either obsolete, no longer being developed, or may no longer work. Learn more.
+1 day 13 hr ago	382.v5697b_32134e8	47
+
+GitLab Branch Source
+Version751.v1c8069c57e13
+Provides branch source and folder organization functionality for GitLab Repositories in Jenkins
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+20 days ago	660.vd45c0f4c0042	96
+
+Kubernetes
+Version4568.v451eb_61b_83ea_
+Cloud Providers
+Cluster Management
+kubernetes
+Agent Management
+This plugin integrates Jenkins with Kubernetes
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Credentials (0.10.0)
+Kubernetes Client API (6.4.1-215.v2ed17097a_8e9)
+6 days 16 hr ago	3937.vd7b_82db_e347b_	97
+
+Kubernetes CLI
+Version1.375.v8001982544ba
+kubernetes
+Configure kubectl for Kubernetes
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Credentials (0.10.0)
+10 mo ago	1.12.0	100
+
+Kubernetes Client API
+Version7.3.1-256.v788a_0b_787114
+kubernetes
+Library plugins (for use by other plugins)
+Kubernetes Client API plugin for use by other Jenkins plugins.
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are affected by this:
+Kubernetes Credentials (0.10.0)
+Kubernetes (3937.vd7b_82db_e347b_)
+Kubernetes Credentials Provider (1.225.v14f9e6b_28f53)
+1 yr 5 mo ago	6.4.1-215.v2ed17097a_8e9	90
+
+Kubernetes Credentials
+Version207.v492f58828b_ed
+kubernetes
+credentials
+Common classes for Kubernetes credentials
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are affected by this:
+Kubernetes CLI (1.12.0)
+Kubernetes (3937.vd7b_82db_e347b_)
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Client API (6.4.1-215.v2ed17097a_8e9)
+11 mo ago	0.10.0	97
+
+Kubernetes Credentials Provider
+Version1.324.v5271cd145cb_1
+kubernetes
+credentials
+Provides a read only credentials store backed by Kubernetes.
+Warning: This plugin requires newer versions of dependencies and at least one of those plugins is not compatible with the installed version. This is usually the case because its behavior changed, or it uses a different settings format than the installed version. Jobs using that plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+The following plugins are incompatible:
+Kubernetes Client API (6.4.1-215.v2ed17097a_8e9)
+1 mo 24 days ago	1.225.v14f9e6b_28f53	94
+
+Matrix Authorization Strategy
+Version3.3
+Security
+Authentication and User Management
+Offers matrix-based security authorization strategies (global and per-project).
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+5 mo 10 days ago	3.1.7	100
+
+ThinBackup
+Version2.1.5
+Miscellaneous
+Backups the most important global and job specific configuration files.
+Warning: The new version of this plugin is marked as incompatible with the installed version of the plugin. This is usually the case because its behavior changed, or because it uses a different settings format than the installed version. Jobs using this plugin may need to be reconfigured, and/or you may not be able to cleanly revert to the prior version without manually restoring old settings. Consult the plugin release notes for details.
+Applying this update will address security vulnerabilities in the currently installed version.
+4 mo 0 days ago	1.18	100
+
+Timestamper
+Version1042.v7996c05c9c96
+Build Wrappers
+Adds timestamps to the Console Output
+6 days 13 hr ago	1.25	100
